@@ -1,0 +1,9 @@
+tx_id,tx_date,account_id,currency,amount,counterparty
+TX-1001,2026-12-01,ACC-01,UZS,1500000.00,Supplier Alpha
+TX-1002,2026-12-01,ACC-01,UZS,420000.50,Client Beta
+TX-1003,2026-12-02,ACC-02,USD,1250.00,Export Partner
+TX-1003,2026-12-02,ACC-02,USD,1250.00,Export Partner
+TX-1004,2026-12-02,ACC-02,USD,-50.00,Invalid Reversal
+TX-1005,2026-12-03,ACC-03,UZS,,Missing Amount Co
+TX-1006,2026-12-03,ACC-03,UZS,890000.00,Logistics LLC
+TX-1007,2026-12-04,ACC-01,USD,999999.00,Outlier Wire
